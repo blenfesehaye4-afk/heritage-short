@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-26T07:38:00+00:00",
+  "extra": {
+    "model": "OpenAI image generation (exact model identifier unavailable)",
+    "reference_image_sha256": "9ca74c75c7c7a61b2bf998aa4f862a05576c28d162f05ec1d36f9407e95554e9",
+    "seed": null,
+    "prompt": "A photorealistic young Ethiopian man, based on the supplied father reference photo, standing on a quiet rural village lane. He is focused on work and supporting his family, wearing modest period-appropriate clothing. Natural facial proportions, realistic eyes and hands, warm daylight, authentic Ethiopian village details, cinematic 16:9 composition."
+  },
+  "input_hash": "c74c90d9c9615b7c35a6efb515f68da89be3e69fb6c5fdbfb7ff324fb24fcde7",
+  "output_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/keyframes/shot_01.png",
+  "shot_id": "shot_01",
+  "stage": "keyframes"
+}

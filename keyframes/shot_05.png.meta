@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-26T07:38:00+00:00",
+  "extra": {
+    "model": "OpenAI image generation (exact model identifier unavailable)",
+    "reference_image_sha256": "9ca74c75c7c7a61b2bf998aa4f862a05576c28d162f05ec1d36f9407e95554e9",
+    "seed": null,
+    "prompt": "A photorealistic young Ethiopian woman based on the supplied mother reference photo, sweeping the yard of a traditional village compound with a simple handmade broom. She wears a modest white traditional netela/shawl and patterned skirt. Golden afternoon sunlight catches a little dust in the air; natural face, realistic hands, cinematic 16:9 composition."
+  },
+  "input_hash": "f87664c0400c76e0d01f7b0c8f1a24baa4a50c2252e0a5df671a2bf8e53dd12a",
+  "output_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/keyframes/shot_05.png",
+  "shot_id": "shot_05",
+  "stage": "keyframes"
+}

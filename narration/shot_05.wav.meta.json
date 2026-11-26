@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-11-26T10:12:56.219282+00:00",
+  "extra": {
+    "actual_model": "gemini-3.8-flash-tts",
+    "voice": "Aoede"
+  },
+  "input_hash": "ca3b9833195c430a7fcf5c7d43e250680dfddd9187954733c5705b87b42a7943",
+  "output_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_05.wav",
+  "shot_id": "shot_05",
+  "stage": "narration"
+}

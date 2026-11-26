@@ -1,0 +1,179 @@
+{
+  "project": {
+    "title": "The Music of Her Laugh",
+    "language": "en",
+    "target_aspect_ratios": [
+      "16:9",
+      "9:16"
+    ],
+    "style_block": "warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette, zero text, zero borders",
+    "character_sheet_prompt": "Portrait of an elderly Ethiopian grandmother in her early seventies, warm deep brown skin, gentle crinkles around deep-set amber-brown eyes, silver-gray hair tucked under a soft white cotton netela shawl with yellow woven borders, wearing an embroidered cream habesha kemis dress, warm open-mouthed authentic laughter showing gentle natural teeth, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette, zero text, zero borders",
+    "narrator_voice": "Aoede",
+    "narrator_style": "Warm, intimate oral family storyteller with gentle emotional resonance.",
+    "narrator_pacing": "unhurried, gentle, nostalgic, tender",
+    "end_card_text": "In loving memory of the laughter that anchored our home.",
+    "character_bible": "Grandmother: Ethiopian woman in her early 70s, deep warm brown skin, deep-set laughing amber-brown eyes, crinkled smile lines, silver-white hair pinned beneath a sheer white netela cotton scarf with mustard-yellow border embroidery, wearing a cream textured cotton habesha kemis with yellow embroidered neckline, warm wrinkled hands. | Grandchild: 7-year-old Ethiopian child, warm medium brown complexion, bright rounded dark brown eyes, short curly black hair, wearing an ochre-yellow natural cotton linen shirt and earthy brown trousers.",
+    "character_profiles": [
+      {
+        "key": "grandmother",
+        "label": "Grandmother",
+        "description": "Ethiopian woman in her early 70s, deep warm brown skin, deep-set laughing amber-brown eyes, crinkled smile lines, silver-white hair pinned beneath a sheer white netela cotton scarf with mustard-yellow border embroidery, wearing a cream textured cotton habesha kemis with yellow embroidered neckline, warm wrinkled hands.",
+        "reference_image": ""
+      },
+      {
+        "key": "grandchild",
+        "label": "Grandchild",
+        "description": "7-year-old Ethiopian child, warm medium brown complexion, bright rounded dark brown eyes, short curly black hair, wearing an ochre-yellow natural cotton linen shirt and earthy brown trousers.",
+        "reference_image": ""
+      }
+    ]
+  },
+  "music": {
+    "caption": "Gentle acoustic krar plucks layered with warm felt piano chords, tender fingerpicked acoustic guitar, and soft wooden percussion evoking nostalgic golden highland memories.",
+    "bpm": 74.0,
+    "key": "G Major",
+    "duration_s": 75.1,
+    "instrumental": true,
+    "candidates_seeds": [
+      10842,
+      59281,
+      74319
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "reason": "Establish the village setting and early morning light where her memory lives.",
+      "duration_s": 8.7,
+      "shot_type": "wide",
+      "image_prompt": "Wide shot of a stone and clay courtyard in an Ethiopian highland village with acacia trees in the distance, steam rising from a clay jebena coffee pot sitting on hot charcoal embers, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Slow drifting forward dolly movement past clay walls toward the smoking clay jebena pot in soft golden morning haze.",
+      "seed": 204918,
+      "narration_text": "Long before you saw her, you could hear the morning waking up to her voice.",
+      "subtitle_en": "Long before you saw her, you could hear the morning waking up to her voice.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": false,
+      "characters": [],
+      "reference_images": []
+    },
+    {
+      "id": "shot_02",
+      "reason": "Introduce grandmother roasting coffee beans while sharing a smile.",
+      "duration_s": 8.7,
+      "shot_type": "medium",
+      "image_prompt": "Medium shot of an Ethiopian grandmother in her early 70s with deep warm brown skin, crinkled smile lines, and a sheer white netela scarf with yellow trim over silver hair, holding a smoking metal roasting pan filled with dark coffee beans over a small brazier, smiling warmly, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Subtle handheld pedestal up revealing her joyful expression as she gently swirls roasted coffee beans.",
+      "seed": 492015,
+      "narration_text": "She started every day by roasting coffee, her chuckles rising right along with the aromatic smoke.",
+      "subtitle_en": "She started every day by roasting coffee, her chuckles rising right along with the aromatic smoke.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": true,
+      "characters": [
+        "grandmother"
+      ],
+      "reference_images": []
+    },
+    {
+      "id": "shot_03",
+      "reason": "Show the child listening intently to her humorous storytelling.",
+      "duration_s": 9.2,
+      "shot_type": "medium",
+      "image_prompt": "Medium shot of a 7-year-old Ethiopian child with warm medium brown skin and curly black hair in an ochre-yellow shirt sitting on a low wooden stool, looking upward with wide smiling eyes beside an Ethiopian grandmother in her early 70s wearing a cream habesha kemis and white netela scarf who gestures humorously with both open hands, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Gentle slow push-in focusing between the laughing child and grandmother's animated hand gestures.",
+      "seed": 731940,
+      "narration_text": "Whenever she told an old village tale, she could never get through the punchline without giggling.",
+      "subtitle_en": "Whenever she told an old village tale, she could never get through the punchline without giggling.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": true,
+      "characters": [
+        "grandmother",
+        "grandchild"
+      ],
+      "reference_images": []
+    },
+    {
+      "id": "shot_04",
+      "reason": "Close-up on grandmother bursting into full hearty laughter.",
+      "duration_s": 9.8,
+      "shot_type": "close-up",
+      "image_prompt": "Close-up of an Ethiopian grandmother in her early 70s with deep warm brown skin, deep crow's feet crinkling with sheer joy, mouth wide open in full unrestrained laughter, white cotton netela scarf resting softly on her silver hair and shoulders, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Very slow gentle handheld drift holding tight on her shaking shoulders and laughing facial features.",
+      "seed": 883104,
+      "narration_text": "It was a deep, infectious laugh that started in her chest and shook her entire shoulders.",
+      "subtitle_en": "It was a deep, infectious laugh that started in her chest and shook her entire shoulders.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": true,
+      "characters": [
+        "grandmother"
+      ],
+      "reference_images": []
+    },
+    {
+      "id": "shot_05",
+      "reason": "Show the sensory details of her hands wiping away tears of laughter.",
+      "duration_s": 8.7,
+      "shot_type": "close-up",
+      "image_prompt": "Close-up of aged, wrinkled deep-brown hands lifting the corner of a sheer white embroidered netela scarf to gently wipe a single joyful tear from a crinkled cheekbone in warm sunlight, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Smooth micro pan following the hand as the soft white fabric delicately touches her sunlit cheek.",
+      "seed": 315928,
+      "narration_text": "She would wipe joyful tears on the hem of her scarf, wiping and laughing all over again.",
+      "subtitle_en": "She would wipe joyful tears on the hem of her scarf, wiping and laughing all over again.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": true,
+      "characters": [
+        "grandmother"
+      ],
+      "reference_images": []
+    },
+    {
+      "id": "shot_06",
+      "reason": "Capture shared laughter over dinner preparation under golden dusk.",
+      "duration_s": 9.2,
+      "shot_type": "wide",
+      "image_prompt": "Wide shot of an Ethiopian grandmother in her early 70s wearing a cream habesha kemis and an ochre-shirted 7-year-old child sitting beside a woven straw mesob basket beneath a wooden veranda, peeling spices together while both lean into each other with joyful smiles in deep amber dusk light, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Gentle slow lateral tracking shot gliding right across the veranda railing as golden evening dust motes float through the frame.",
+      "seed": 924177,
+      "narration_text": "Even on the hardest days, her laughter filled the veranda with undeniable warmth.",
+      "subtitle_en": "Even on the hardest days, her laughter filled the veranda with undeniable warmth.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": true,
+      "characters": [
+        "grandmother",
+        "grandchild"
+      ],
+      "reference_images": []
+    },
+    {
+      "id": "shot_07",
+      "reason": "Poetic shot showing the child holding the white scarf with quiet appreciation.",
+      "duration_s": 8.1,
+      "shot_type": "medium",
+      "image_prompt": "Medium shot of a 7-year-old Ethiopian child with curly black hair in an ochre-yellow cotton shirt standing in a sunlit doorway, holding a folded white cotton netela scarf with yellow trim against their chest with a serene, fond smile, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Slow gentle dolly back as late golden rays illuminate the fine weave of the white scarf.",
+      "seed": 164053,
+      "narration_text": "Years have passed, but the sound of her joy still echoes in every quiet room.",
+      "subtitle_en": "Years have passed, but the sound of her joy still echoes in every quiet room.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": true,
+      "characters": [
+        "grandchild"
+      ],
+      "reference_images": []
+    },
+    {
+      "id": "shot_08",
+      "reason": "Peaceful closing view of the village courtyard carrying the eternal echo of her warmth.",
+      "duration_s": 8.7,
+      "shot_type": "wide",
+      "image_prompt": "Wide shot of the empty Ethiopian highland courtyard at sunset, warm amber light glowing across earthen pots and wooden stools, a gentle evening breeze stirring the leaves of an ancient acacia tree, warm 35mm golden-hour Ethiopian highland village film still, soft natural grain, consistent colour palette.",
+      "motion_prompt": "Slow gentle upward crane tilt toward the golden clouds fading above the quiet thatched rooftop.",
+      "seed": 651280,
+      "narration_text": "Whenever I close my eyes, I still hear her, laughing like nothing could ever go wrong.",
+      "subtitle_en": "Whenever I close my eyes, I still hear her, laughing like nothing could ever go wrong.",
+      "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "use_reference": false,
+      "characters": [],
+      "reference_images": []
+    }
+  ]
+}

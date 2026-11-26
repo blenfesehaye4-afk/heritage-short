@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-26T07:38:00+00:00",
+  "extra": {
+    "model": "OpenAI image generation (exact model identifier unavailable)",
+    "reference_image_sha256": "9ca74c75c7c7a61b2bf998aa4f862a05576c28d162f05ec1d36f9407e95554e9",
+    "seed": null,
+    "prompt": "A photorealistic traditional Ethiopian family introduction: the young man meets a prospective bride with relatives present in a modest home courtyard. The meeting is respectful and formal, but his expression is reserved and there is no romantic spark. Natural faces, realistic eyes and hands, authentic clothing and setting, cinematic 16:9 composition."
+  },
+  "input_hash": "c078b8cf9a125b73545a24aeab99f8adf1d14448478f80b4afac92e4865ec57d",
+  "output_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/keyframes/shot_03.png",
+  "shot_id": "shot_03",
+  "stage": "keyframes"
+}

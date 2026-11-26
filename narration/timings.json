@@ -1,0 +1,112 @@
+{
+  "title": "How My Parents Met",
+  "language": "am",
+  "narrator_voice": "Aoede",
+  "total_narration_s": 58.7,
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_01.wav",
+      "duration_s": 8.33,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 8.0,
+      "narration_text": "አባቴ በዚያ ዕድሜው፣ ስለ ፍቅር አላሰበም። ብቸኛው ሕልሙ፣ ጠንክሮ ሠርቶ ቤተሰቡን መለወጥ ነበር።",
+      "subtitle_en": "At that age, my father never thought of love; his only dream was lifting his family.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": true
+    },
+    {
+      "shot_id": "shot_02",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_02.wav",
+      "duration_s": 7.67,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 9.0,
+      "narration_text": "ጋብቻ በዕቅዱ ውስጥ አልነበረም። እናቱ ግን፣ ሲያገባ የማየት የመጨረሻ ምኞቷን ተናገረች።",
+      "subtitle_en": "Marriage wasn't in his plans; yet his mother shared her dying wish to see him wed.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": true
+    },
+    {
+      "shot_id": "shot_03",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_03.wav",
+      "duration_s": 7.25,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 8.0,
+      "narration_text": "የእናቱን የመጨረሻ ቃል እንዴት እምቢ ይላል፣ ሕልሙን ትቶ ለቤተሰቡ ግዴታ እጁን ሰጠ።",
+      "subtitle_en": "How could he refuse his mother's final wish? He set aside his dream for duty.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": true
+    },
+    {
+      "shot_id": "shot_04",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_04.wav",
+      "duration_s": 8.13,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 9.0,
+      "narration_text": "ቤተሰቡ ከታላላቅ ቤቶች ብዙ እጩዎችን አመጡለት። እሱ ግን፣ ቤተሰቡን ለማስደሰት ብቻ ተስማማ።",
+      "subtitle_en": "His family brought many respected matches; he agreed solely to make them happy.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": true
+    },
+    {
+      "shot_id": "shot_05",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_05.wav",
+      "duration_s": 6.37,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 8.0,
+      "narration_text": "ከዚያም አንድ ቀን ከሰዓት፣ ከወንድሙ ጋር በመንደሩ ሲሄድ፣ በድንገት ቆሞ ቀረ።",
+      "subtitle_en": "Then one afternoon, walking through the village with his brother, he suddenly stopped.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": true
+    },
+    {
+      "shot_id": "shot_06",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_06.wav",
+      "duration_s": 5.84,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 9.0,
+      "narration_text": "ፀሐይ በሞላው ግቢ ውስጥ፣ አንዲት ወጣት ሴት በወርቃማ አቧራ መካከል ትጠርግ ነበር።",
+      "subtitle_en": "Across a sunlit compound, a young woman was sweeping amid rising golden dust.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": true
+    },
+    {
+      "shot_id": "shot_07",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_07.wav",
+      "duration_s": 7.39,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 9.0,
+      "narration_text": "በአንድ ቅጽበት ተደምሞ ቆመ። ለመጀመሪያ ጊዜ፣ ለግዴታ ሳይሆን ለልቡ መረጠ።",
+      "subtitle_en": "In one moment he stood stunned; for the first time, he chose for his heart, not duty.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": true
+    },
+    {
+      "shot_id": "shot_08",
+      "wav_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/narration/shot_08.wav",
+      "duration_s": 7.72,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "target_duration_s": 10.0,
+      "narration_text": "ወደ ቤተሰቧ ሄዶ እጇን ጠየቀ። ለእናቱ የተገባው ቃልም፣ የእኛ የሁላችን መጀመሪያ ሆነ።",
+      "subtitle_en": "He went to her family for her hand; the promise to his mother became the start of us.",
+      "model": "gemini-3.8-flash-tts",
+      "cache_hit": false
+    }
+  ]
+}

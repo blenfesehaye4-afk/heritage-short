@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-26T07:38:00+00:00",
+  "extra": {
+    "model": "OpenAI image generation (exact model identifier unavailable)",
+    "reference_image_sha256": "9ca74c75c7c7a61b2bf998aa4f862a05576c28d162f05ec1d36f9407e95554e9",
+    "seed": null,
+    "prompt": "A photorealistic, intimate portrait of the young Ethiopian couple at the beginning of their life together. Their faces should resemble the supplied father and mother reference photos, interpreted as younger adults. They share a gentle, genuine smile in a sunlit traditional courtyard, wearing modest elegant Ethiopian clothing. Natural facial proportions, aligned eyes, realistic skin texture, cinematic 16:9 composition."
+  },
+  "input_hash": "6bd80491513214f5c4092133cce2f7ad4e28ae7a9be04e9d8336e9ac851547ac",
+  "output_path": "C:/Users/Bibi/Desktop/heritage-short/outputs/keyframes/shot_08.png",
+  "shot_id": "shot_08",
+  "stage": "keyframes"
+}

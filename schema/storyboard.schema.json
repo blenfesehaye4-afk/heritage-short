@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://heritage-short.local/schema/storyboard.schema.json",
+  "title": "The Heritage Short Storyboard",
+  "description": "Strict schema for The Heritage Short AI short-film storyboard contract.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project", "music", "shots"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "language",
+        "target_aspect_ratios",
+        "style_block",
+        "character_sheet_prompt",
+        "narrator_voice",
+        "narrator_style",
+        "narrator_pacing",
+        "end_card_text"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_aspect_ratios": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]+:[0-9]+$"
+          }
+        },
+        "style_block": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_sheet_prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "narrator_voice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "narrator_style": {
+          "type": "string",
+          "minLength": 1
+        },
+        "narrator_pacing": {
+          "type": "string",
+          "minLength": 1
+        },
+        "end_card_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_bible": {
+          "type": "string"
+        },
+        "character_profiles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key", "label", "description"],
+            "properties": {
+              "key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference_image": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "caption",
+        "bpm",
+        "key",
+        "duration_s",
+        "instrumental",
+        "candidates_seeds"
+      ],
+      "properties": {
+        "caption": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bpm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "duration_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "instrumental": {
+          "type": "boolean"
+        },
+        "candidates_seeds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "reason",
+          "duration_s",
+          "shot_type",
+          "image_prompt",
+          "motion_prompt",
+          "seed",
+          "narration_text",
+          "subtitle_en",
+          "image_model",
+          "use_reference"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-zA-Z0-9_-]+$"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "duration_s": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "shot_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "image_prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "motion_prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "seed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "narration_text": {
+            "type": "string"
+          },
+          "subtitle_en": {
+            "type": "string"
+          },
+          "image_model": {
+            "type": "string",
+            "minLength": 1,
+            "default": "@cf/black-forest-labs/flux-2-klein-4b"
+          },
+          "use_reference": {
+            "type": "boolean"
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "reference_images": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+google-genai
+requests
+jsonschema
+python-dotenv
+Pillow
+pytest
+streamlit
+pydantic
+truststore
